@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="calculator-container">
+        <div class="display">
+            <div id="previous-operand"></div>
+            <div id="current-operand">0</div>
+        </div>
+        <div class="buttons-grid">
+            <!-- First Row -->
+            <button class="btn util" id="clear" onclick="clearAll()">AC</button>
+            <button class="btn util" onclick="plusMinus()">+/-</button>
+            <button class="btn util" onclick="percent()">%</button>
+            <button class="btn op" onclick="setOp('/')">/</button>
+
+            <!-- Second Row -->
+            <button class="btn num" onclick="addNum('7')">7</button>
+            <button class="btn num" onclick="addNum('8')">8</button>
+            <button class="btn num" onclick="addNum('9')">9</button>
+            <button class="btn op" onclick="setOp('*')">*</button>
+
+            <!-- Third Row -->
+            <button class="btn num" onclick="addNum('4')">4</button>
+            <button class="btn num" onclick="addNum('5')">5</button>
+            <button class="btn num" onclick="addNum('6')">6</button>
+            <button class="btn op" onclick="setOp('-')">-</button>
+
+            <!-- Fourth Row -->
+            <button class="btn num" onclick="addNum('1')">1</button>
+            <button class="btn num" onclick="addNum('2')">2</button>
+            <button class="btn num" onclick="addNum('3')">3</button>
+            <button class="btn op" onclick="setOp('+')">+</button>
+
+            <!-- Fifth Row -->
+            <button class="btn num span-two" onclick="addNum('0')">0</button>
+            <button class="btn num" onclick="addNum('.')">.</button>
+            <button class="btn op" onclick="calculate()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
